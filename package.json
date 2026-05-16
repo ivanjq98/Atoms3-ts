@@ -1,0 +1,17 @@
+{
+    "name": "atoms3-ts-starter",
+    "version": "1.0.0",
+    "description": "TypeScript template for M5Stack AtomS3 using Moddable SDK",
+    "main": "dist/main.js",
+    "scripts": {
+        "build": "tsc",
+        "deploy": "tsc && mcconfig -m -p esp32/atoms3"
+    },
+    "devDependencies": {
+        "typescript": "^5.0.0"
+    },
+    "dependencies": {
+        "git": "^0.1.5",
+        "timer": "^1.0.1"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "include": [
+      "$(MODDABLE)/examples/manifest_base.json",
+      "$(MODDABLE)/examples/manifest_piu.json"
+    ],
+    "modules": {
+      "*": "./dist/main"
+    },
+    "platforms": {
+      "esp32/atoms3": {
+        "modules": {
+          "pins": "$(MODULES)/drivers/pins",
+          "button": "$(MODULES)/drivers/button"
+        }
+      }
+    }
+  }
